@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/chromedp/cdproto v0.160.13
-	github.com/chromedp/chromedp v0.24.0
+	github.com/chromedp/chromedp v0.24.3
 	github.com/refraction-networking/utls v1.8.2
 	golang.org/x/net v0.63.0
 	gopkg.in/yaml.v3 v3.0.1
