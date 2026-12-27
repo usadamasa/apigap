@@ -29,3 +29,15 @@ jobs:
       - run: go vet ./...
       - run: go test ./...
       - run: go build -o /dev/null .
+
+  # ruleset の必須チェックにはこのジョブだけを登録する。チェックのジョブを足したら needs にも並べる。
+  # always() を外すと、CI がキャンセルされたときに skipped になり、必須チェックを通ってしまう
+  ci-status-check:
+    needs:
+      - ci
+    if: always()
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
+    steps:
+      - if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
+        run: exit 1
