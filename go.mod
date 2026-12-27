@@ -1,6 +1,6 @@
 module github.com/usadamasa/apigap
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/chromedp/cdproto v0.160.13
@@ -11,7 +11,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.6 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/go-json-experiment/json v0.0.0-20260623181947-01eb4420fa68 // indirect
 	github.com/klauspost/compress v1.20.2 // indirect
 	golang.org/x/crypto v0.61.0 // indirect
