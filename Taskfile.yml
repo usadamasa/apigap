@@ -18,6 +18,18 @@ tasks:
     cmds:
       - test -z "$(gofmt -l . | grep -v '^tmp/')"
       - go vet ./...
+      - task: vulncheck
+
+  vulncheck:
+    desc: 到達する既知の脆弱性を調べる (CI と週次の vulncheck workflow も同じコマンドで合否を決める)
+    cmds:
+      - go tool govulncheck ./...
+
+  vulncheck:module:
+    desc: 到達しないものも含めて脆弱性を調べる (週次の workflow は表示するだけ)
+    # 到達しない修正版無しの脆弱性でも落ちるため、合否には入れない
+    cmds:
+      - go tool govulncheck -scan module
 
   ci:
     desc: lint + test + build
