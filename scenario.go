@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"sort"
 
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v4"
 )
 
 // Scenario はシナリオ YAML 1 ファイル。steps を上から順に実行する。

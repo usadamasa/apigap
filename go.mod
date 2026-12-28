@@ -6,8 +6,8 @@ require (
 	github.com/chromedp/cdproto v0.162.7
 	github.com/chromedp/chromedp v0.24.8
 	github.com/refraction-networking/utls v1.8.2
+	go.yaml.in/yaml/v4 v4.0.0
 	golang.org/x/net v0.65.0
-	gopkg.in/yaml.v3 v3.0.1
 )
 
 require (
