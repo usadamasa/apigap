@@ -8,7 +8,7 @@ import (
 	"regexp"
 	"strings"
 
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v4"
 )
 
 // Config は apigap.yaml の形。相対パスは設定ファイルのあるディレクトリ基準で解決する。
