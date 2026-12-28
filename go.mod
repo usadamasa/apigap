@@ -3,7 +3,7 @@ module github.com/usadamasa/apigap
 go 1.27.5
 
 require (
-	github.com/chromedp/cdproto v0.161.4
+	github.com/chromedp/cdproto v0.162.7
 	github.com/chromedp/chromedp v0.24.8
 	github.com/refraction-networking/utls v1.8.2
 	golang.org/x/net v0.65.0
