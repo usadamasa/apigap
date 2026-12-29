@@ -1,6 +1,6 @@
 version: 2
 updates:
-  # 2 つとも group は作らず、パッケージごとに PR を出させる。group の PR が開いた
+  # どれも group は作らず、パッケージごとに PR を出させる。group の PR が開いた
   # ままだと同じ group の更新が全部止まり、1 つの更新の不具合で他の更新まで
   # 巻き添えになる。
   - package-ecosystem: gomod
@@ -9,6 +9,13 @@ updates:
       interval: weekly
 
   - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+
+  # devShell の Go と go-task の版は flake.lock の input (nixpkgs と patch-go) の rev で決まる。
+  # nix の対象は flake.lock の更新だけで、security updates は出ない。
+  - package-ecosystem: nix
     directory: /
     schedule:
       interval: weekly

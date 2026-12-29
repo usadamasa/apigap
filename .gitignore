@@ -27,6 +27,9 @@ go.work.sum
 # env file
 .env
 
+# direnv (nix-direnv の devShell のキャッシュ)
+/.direnv/
+
 # Build outputs and local temporary files
 /bin/
 /tmp/
