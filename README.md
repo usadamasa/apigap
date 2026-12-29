@@ -184,3 +184,14 @@ WAF 配下のあるサイトに対して、同じ Cookie と UA で軸だけ変�
 「TLS 指紋を似せれば通る」は成り立たず、この場ではプロトコルとヘッダの組み合わせのほうが
 効きました。別のサイトでは別の軸が効くかもしれないので、probe は軸を切り替えて表にするだけで、
 どれが効くかは決めません。
+
+## 開発
+
+Go と `task` は `flake.nix` の devShell が提供します。`.envrc` (nix-direnv の `use flake`) が PATH を通すので、
+リポジトリに入って `direnv allow` すれば使えます。
+
+```bash
+task build   # bin/apigap をビルドする
+task test    # テストを実行する
+task ci      # lint + test + build
+```
